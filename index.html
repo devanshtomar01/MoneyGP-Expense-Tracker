@@ -4,18 +4,19 @@
     <meta charset="UTF-8">
     <title>MoneyGP - Expense Tracker</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" href="assets/piggy-bank.png">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
 
     <div class="container">
-        <h1 class="app-title">Money<span class="highlight-gp">GP</span></h1>
-        <div class="moto-container">
-            <span class="moto-primary">STAY ON TRACK</span>
-            <span class="moto-secondary">AND DRIVE YOUR WEALTH</span>
+        <div class="hero-row">
+            <h1 class="app-title">Money<span class="highlight-gp">GP</span></h1>
+            <div class="moto-container">
+                <span class="moto-primary">SMART MONEY LOG</span>
+                <span class="moto-secondary">TRACK EVERY MOVE</span>
+            </div>
         </div>
 
         <div class="form-card">
@@ -25,17 +26,33 @@
                 <option value="expense">Expense</option>
                 <option value="income">Income</option>
             </select>
+            <div class="category-chooser">
+                <select id="category"></select>
+                <button id="createCategoryBtn" type="button" class="ghost-button">+ Category</button>
+            </div>
             <button id="addBtn">Add</button>
         </div>
 
-        <div class="balance">
-            Balance: ₹<span id="balance">0</span>
+        <div class="summary-row">
+            <div class="summary-item balance-item">
+                <span class="summary-label">Net Balance</span>
+                <span class="summary-value">₹<span id="balance">0</span></span>
+            </div>
+            <div class="summary-item income-item">
+                <span class="summary-label">Income</span>
+                <span class="summary-value">₹<span id="incomeTotal">0</span></span>
+            </div>
+            <div class="summary-item expense-item">
+                <span class="summary-label">Expense</span>
+                <span class="summary-value">₹<span id="expenseTotal">0</span></span>
+            </div>
         </div>
 
         <div class="data-section">
 
             <div class="chart-wrapper" id="chartWrapper">
                 <div class="chart-container">
+                    <h3>Income vs Expense</h3>
                     <canvas id="expenseChart"></canvas>
                 </div>
             </div>
@@ -46,6 +63,7 @@
                         <tr>
                             <th>Title</th>
                             <th>Amount</th>
+                            <th>Category</th>
                             <th>Type</th>
                             <th>Time</th>
                             <th>Action</th>
@@ -53,12 +71,17 @@
                     </thead>
                     <tbody id="expenseList"></tbody>
                 </table>
+                <div class="table-actions">
+                    <button id="downloadReportBtn" type="button" class="report-button" data-tooltip="download monthly report">Monthly Report</button>
+                </div>
             </div>
 
         </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
     <script src="scripts/script.js"></script>
 
 </body>
