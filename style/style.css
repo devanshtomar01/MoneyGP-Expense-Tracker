@@ -407,7 +407,6 @@ td {
         transform: translateY(0);
     }
 }
-
 @media (max-width: 768px) {
     body {
         padding: 16px 10px;

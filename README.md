@@ -2,7 +2,7 @@
 
 > **"SMART MONEY LOG — TRACK EVERY MOVE"**
 
-A minimal, dark-themed expense tracker built to manage personal finances with clarity and simplicity. I developed this as a **Semester Mini-Project** to practice DOM manipulation, state management, and modern UI/UX design principles with a focus on clean, aesthetic interfaces.
+A minimal, dark-themed expense tracker built to manage personal finances with clarity and simplicity. I developed this as a **Semester Mini-Project** to practice DOM manipulation, state management, and modern UI/UX design principles with a focus on clean, aesthetic interface.
 
 ![Dashboard Preview](./assets/dashboard-preview.png)
 *(A screenshot of the application running with sample data)*

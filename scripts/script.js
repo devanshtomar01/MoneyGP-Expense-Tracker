@@ -9,7 +9,6 @@ let categories = JSON.parse(localStorage.getItem("categories")) || [
     "Other"
 ];
 let chart;
-
 const titleInput = document.getElementById("title");
 const amountInput = document.getElementById("amount");
 const typeInput = document.getElementById("type");
