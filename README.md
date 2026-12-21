@@ -81,4 +81,4 @@ This project pushed me beyond basic tutorials. I explored:
 
 ## Author
 
-Devansh Tomar B.Tech Computer Science Engineering
+Devansh Tomar
